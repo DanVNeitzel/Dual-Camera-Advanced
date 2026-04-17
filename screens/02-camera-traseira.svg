@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 780" width="360" height="780" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="360" height="780" fill="#050505"/>
+
+  <!-- ── HEADER ── -->
+  <rect x="0" y="0" width="360" height="52" fill="#000000" opacity="0.8"/>
+  <text x="18" y="32" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="2">DUAL CAMERA</text>
+  <rect x="270" y="12" width="32" height="28" rx="8" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="286" y="31" font-size="16" fill="#fff" text-anchor="middle">⊟</text>
+  <rect x="312" y="12" width="32" height="28" rx="8" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="328" y="31" font-size="14" fill="#fff" text-anchor="middle">🖼</text>
+
+  <!-- ── CÂMERA TRASEIRA (tela inteira) ── -->
+  <rect x="0" y="52" width="360" height="610" fill="#0a1a0a"/>
+  <!-- Fundo simulando exterior -->
+  <rect x="0" y="52" width="360" height="610" fill="#0b1c0b"/>
+  <ellipse cx="100" cy="350" rx="160" ry="120" fill="#162816" opacity="0.5"/>
+  <ellipse cx="290" cy="200" rx="100" ry="130" fill="#1a3018" opacity="0.4"/>
+  <rect x="0" y="520" width="360" height="142" fill="#0e1f0e"/>
+  <!-- Horizonte -->
+  <line x1="0" y1="430" x2="360" y2="430" stroke="#1a3a1a" stroke-width="2"/>
+  <!-- Grade de foco -->
+  <line x1="120" y1="52"  x2="120" y2="662" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="240" y1="52"  x2="240" y2="662" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="0"   y1="255" x2="360" y2="255" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="0"   y1="458" x2="360" y2="458" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <!-- Quadrado de foco central -->
+  <rect x="130" y="270" width="100" height="100" rx="4" fill="none" stroke="#ffcc00" stroke-width="1.5" opacity="0.7"/>
+  <line x1="130" y1="320" x2="145" y2="320" stroke="#ffcc00" stroke-width="1.5" opacity="0.7"/>
+  <line x1="215" y1="320" x2="230" y2="320" stroke="#ffcc00" stroke-width="1.5" opacity="0.7"/>
+  <line x1="180" y1="270" x2="180" y2="285" stroke="#ffcc00" stroke-width="1.5" opacity="0.7"/>
+  <line x1="180" y1="355" x2="180" y2="370" stroke="#ffcc00" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Label badge -->
+  <rect x="10" y="62" width="114" height="22" rx="6" fill="#000000" fill-opacity="0.55"/>
+  <text x="67" y="77" font-size="11" fill="#ffffff" text-anchor="middle" opacity="0.9">Câmera Traseira</text>
+  <!-- Status dot -->
+  <circle cx="344" cy="652" r="5" fill="#4ade80"/>
+
+  <!-- ── CONTROL BAR ── -->
+  <rect x="0" y="662" width="360" height="118" fill="#000000" fill-opacity="0.85"/>
+  <rect x="0" y="662" width="360" height="1" fill="#ffffff" fill-opacity="0.07"/>
+
+  <!-- Cam/Quality row -->
+  <rect x="12" y="674" width="276" height="30" rx="15" fill="#ffffff" fill-opacity="0.07"/>
+  <text x="45" y="693" font-size="11" fill="#888" text-anchor="middle">⊞ Dual</text>
+  <!-- Traseira (active) -->
+  <rect x="78" y="677" width="76" height="24" rx="12" fill="#ffffff" fill-opacity="0.18"/>
+  <text x="116" y="693" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">📷 Traseira</text>
+  <text x="205" y="693" font-size="11" fill="#888" text-anchor="middle">🤳 Frontal</text>
+  <!-- ⚙ button -->
+  <rect x="300" y="674" width="50" height="30" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="325" y="694" font-size="15" fill="#fff" text-anchor="middle">⚙</text>
+
+  <!-- Control row -->
+  <rect x="12" y="714" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/>
+  <rect x="15" y="717" width="56" height="22" rx="11" fill="#ffffff" fill-opacity="0.18"/>
+  <text x="43" y="732" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">📷 Foto</text>
+  <text x="104" y="732" font-size="11" fill="#888" text-anchor="middle">🎥 Vídeo</text>
+  <!-- Action button -->
+  <circle cx="248" cy="728" r="32" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="248" cy="728" r="24" fill="#ffffff"/>
+</svg>

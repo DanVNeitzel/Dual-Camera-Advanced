@@ -1,0 +1,256 @@
+/* ── Trigger button ──────────────────────────────────────────────────────── */
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.18s;
+}
+
+.trigger:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.trigger:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.triggerIcon {
+  line-height: 1;
+}
+
+/* ── Backdrop ────────────────────────────────────────────────────────────── */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 1000;
+  padding: 0;
+  animation: fadeIn 0.18s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── Modal sheet ────────────────────────────────────────────────────────── */
+.modal {
+  width: 100%;
+  max-width: 480px;
+  background: #111;
+  border-radius: 20px 20px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0 0 32px;
+  overflow: hidden;
+  animation: slideUp 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  max-height: 90dvh;
+  overflow-y: auto;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────── */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 20px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  position: sticky;
+  top: 0;
+  background: #111;
+  z-index: 1;
+}
+
+.headerIcon {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.headerTitle {
+  flex: 1;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+.closeBtn {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 50%;
+  color: #aaa;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.closeBtn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+/* ── Section ─────────────────────────────────────────────────────────────── */
+.section {
+  padding: 18px 20px 0;
+}
+
+.sectionLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #666;
+  margin: 0 0 12px;
+}
+
+/* ── Quality cards ──────────────────────────────────────────────────────── */
+.cards {
+  display: flex;
+  gap: 10px;
+}
+
+.card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 14px 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid transparent;
+  border-radius: 14px;
+  cursor: pointer;
+  color: #aaa;
+  transition: background 0.18s, border-color 0.18s, color 0.18s;
+  position: relative;
+  text-align: center;
+}
+
+.card:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.cardActive {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.cardLocked {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.cardLabel {
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.cardHint {
+  font-size: 0.7rem;
+  color: #888;
+}
+
+.cardDetail {
+  font-size: 0.65rem;
+  color: #666;
+  margin-top: 2px;
+}
+
+.cardLockBadge {
+  font-size: 0.6rem;
+  color: #555;
+  margin-top: 4px;
+  line-height: 1.3;
+}
+
+.cardCheck {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  color: #4ade80;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* ── Dica ────────────────────────────────────────────────────────────────── */
+.hint {
+  font-size: 0.72rem;
+  color: #666;
+  margin: 10px 0 0;
+  line-height: 1.5;
+}
+
+/* ── Info grid ──────────────────────────────────────────────────────────── */
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.infoItem {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.infoKey {
+  font-size: 0.65rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.infoVal {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* ── Confirm button ─────────────────────────────────────────────────────── */
+.confirmBtn {
+  display: block;
+  width: calc(100% - 40px);
+  margin: 20px 20px 0;
+  padding: 14px;
+  background: #fff;
+  color: #000;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.confirmBtn:hover {
+  background: #ddd;
+}
+

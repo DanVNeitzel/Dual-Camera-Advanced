@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 780" width="360" height="780" font-family="system-ui, -apple-system, sans-serif">
+  <!-- Background -->
+  <rect width="360" height="780" fill="#050505"/>
+
+  <!-- ── HEADER ── -->
+  <rect x="0" y="0" width="360" height="52" fill="#000000" opacity="0.8"/>
+  <text x="18" y="32" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="2">DUAL CAMERA</text>
+  <!-- Layout button -->
+  <rect x="270" y="12" width="32" height="28" rx="8" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="286" y="31" font-size="16" fill="#fff" text-anchor="middle">⊟</text>
+  <!-- Gallery button -->
+  <rect x="312" y="12" width="32" height="28" rx="8" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="328" y="31" font-size="14" fill="#fff" text-anchor="middle">🖼</text>
+
+  <!-- ── CÂMERA TRASEIRA ── -->
+  <rect x="0" y="52" width="360" height="330" fill="#0d1a0d"/>
+  <!-- Simulação de fundo externo (paisagem) -->
+  <rect x="0" y="52" width="360" height="330" fill="#0a1a0a"/>
+  <ellipse cx="180" cy="200" rx="120" ry="80" fill="#1a2e1a" opacity="0.6"/>
+  <rect x="0" y="300" width="360" height="82" fill="#0f1f0f"/>
+  <!-- Grade de foco -->
+  <line x1="120" y1="100" x2="120" y2="380" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="240" y1="100" x2="240" y2="380" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="0"   y1="162" x2="360" y2="162" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="0"   y1="272" x2="360" y2="272" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <!-- Label badge -->
+  <rect x="10" y="62" width="114" height="22" rx="6" fill="#000000" fill-opacity="0.55"/>
+  <text x="67" y="77" font-size="11" fill="#ffffff" text-anchor="middle" opacity="0.9">Câmera Traseira</text>
+  <!-- Status dot ativo -->
+  <circle cx="344" cy="370" r="5" fill="#4ade80"/>
+
+  <!-- ── DIVIDER ── -->
+  <rect x="0" y="382" width="360" height="2" fill="#ffffff" fill-opacity="0.12"/>
+
+  <!-- ── CÂMERA FRONTAL ── -->
+  <rect x="0" y="384" width="360" height="278" fill="#0a0d1a"/>
+  <!-- Simulação de rosto (selfie) -->
+  <ellipse cx="180" cy="490" rx="55" ry="65" fill="#1e1a0e" opacity="0.5"/>
+  <ellipse cx="180" cy="430" rx="40" ry="38" fill="#2a2418" opacity="0.45"/>
+  <!-- Grade de foco -->
+  <line x1="120" y1="384" x2="120" y2="662" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="240" y1="384" x2="240" y2="662" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="0"   y1="476" x2="360" y2="476" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="0"   y1="570" x2="360" y2="570" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <!-- Label badge (espelhado) -->
+  <rect x="10" y="394" width="110" height="22" rx="6" fill="#000000" fill-opacity="0.55"/>
+  <text x="65" y="409" font-size="11" fill="#ffffff" text-anchor="middle" opacity="0.9">Câmera Frontal</text>
+  <!-- Status dot ativo -->
+  <circle cx="344" cy="652" r="5" fill="#4ade80"/>
+
+  <!-- ── CONTROL BAR ── -->
+  <rect x="0" y="662" width="360" height="118" fill="#000000" fill-opacity="0.85"/>
+  <rect x="0" y="662" width="360" height="1" fill="#ffffff" fill-opacity="0.07"/>
+
+  <!-- Cam/Quality row -->
+  <rect x="12" y="674" width="276" height="30" rx="15" fill="#ffffff" fill-opacity="0.07"/>
+  <!-- Dual (active) -->
+  <rect x="15" y="677" width="60" height="24" rx="12" fill="#ffffff" fill-opacity="0.18"/>
+  <text x="45" y="693" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">⊞ Dual</text>
+  <!-- Traseira -->
+  <text x="113" y="693" font-size="11" fill="#888" text-anchor="middle">📷 Traseira</text>
+  <!-- Frontal -->
+  <text x="205" y="693" font-size="11" fill="#888" text-anchor="middle">🤳 Frontal</text>
+  <!-- ⚙ button -->
+  <rect x="300" y="674" width="50" height="30" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="325" y="694" font-size="15" fill="#fff" text-anchor="middle">⚙</text>
+
+  <!-- Control row -->
+  <!-- Mode toggle -->
+  <rect x="12" y="714" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/>
+  <rect x="15" y="717" width="56" height="22" rx="11" fill="#ffffff" fill-opacity="0.18"/>
+  <text x="43" y="732" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">📷 Foto</text>
+  <text x="104" y="732" font-size="11" fill="#888" text-anchor="middle">🎥 Vídeo</text>
+
+  <!-- Action button (foto) -->
+  <circle cx="248" cy="728" r="32" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="248" cy="728" r="24" fill="#ffffff"/>
+
+  <!-- Spacer placeholder -->
+  <rect x="308" y="714" width="42" height="28" rx="8" fill="none"/>
+</svg>
